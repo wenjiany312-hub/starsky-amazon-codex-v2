@@ -49,14 +49,14 @@
 
 ### 旗舰版 · 星空 AI 智能运营调控终端 + S7 备货物流
 
-Codex 旗舰发行 **3.0.59**，插件 **3.0.59+codex-flagship.20261128.2**，内含 **0.2.0-alpha.43** 引擎（**45 个 Skill** 含 S7 备货物流 + 3 大知识库）。
+Codex 旗舰发行 **3.0.60**，插件 **3.0.60+codex-flagship.20261129.1**，内含 **0.2.0-alpha.43** 引擎（**45 个 Skill** 含 S7 备货物流 + 3 大知识库）。
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.59-codex-flagship/Starsky-Codex-Flagship-3.0.59-windows.zip) |
-| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.59-codex-flagship/Starsky-Codex-Flagship-3.0.59-macos.zip) |
+| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.60-codex-flagship/Starsky-Codex-Flagship-3.0.60-windows.zip) |
+| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.60-codex-flagship/Starsky-Codex-Flagship-3.0.60-macos.zip) |
 
-[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.0.59-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [旗舰使用说明](docs/flagship/使用说明.md) · [会员更新说明](docs/flagship/会员更新说明.md) · [旗舰版更新记录](docs/flagship/更新记录.md)
+[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.0.60-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [旗舰使用说明](docs/flagship/使用说明.md) · [会员更新说明](docs/flagship/会员更新说明.md) · [旗舰版更新记录](docs/flagship/更新记录.md)
 
 完整解压 → 运行「申请授权」 → 私信坚哥发送“Codex 正式版 + 旗舰版 + 系统 + 本机申请码” → 确认购买后取得 **`SKYC2.`** 本机授权 → 运行「安装与更新」 → 重启 官方 Codex 后新会话输入「启动星空」。不要发送店铺凭据。
 
@@ -99,9 +99,9 @@ Codex 运营发行 **3.0.49**，插件 **3.0.49+codex-basic.20261112.1**（40 �
 
 正式版只接收本正式版通道（`SKYC2.`）的对应档位更新。旧测试版 `SKYC1.` 授权不会自动转换成正式版授权；授权绑定申请时的电脑，不支持换机；不同版本档需联系作者分别办理。
 
-## 最新版本 · 旗舰版 3.0.59（2026-11-28）
+## 最新版本 · 旗舰版 3.0.60（2026-11-28）
 
-运营版 **3.0.49**，旗舰版 **3.0.59**。
+运营版 **3.0.49**，旗舰版 **3.0.60**。
 
 - **插件说明、口令卡与接入指南全面统一**：插件元信息、概览页、使用说明与「启动星空」选择卡全部更新为「星空 AI 智能运营调控终端」，补齐 S6 三大 ERP（领星 / 优麦云 / 赛狐）与 S7 备货物流说明。
 - **新增《06-S6与S7旗舰接入指南.html》与 S6/S7 口令卡**：旗舰版安装包新增 S6 四大接入渠道与 S7 备货看板专属离线指南，《01-口令速查.html》新增 8 张 S6/S7 常用操作卡。
@@ -112,7 +112,7 @@ Codex 运营发行 **3.0.49**，插件 **3.0.49+codex-basic.20261112.1**（40 �
 
 ## 产品演进
 
-星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.9 – 3.0.49 / 旗舰版 3.0.9 – 3.0.59。逐版明细见 [更新历程](docs/更新历程.md)。
+星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.9 – 3.0.49 / 旗舰版 3.0.9 – 3.0.60。逐版明细见 [更新历程](docs/更新历程.md)。
 
 <details>
 <summary><b>阶段一 · 搭起选品到上架的主链路</b>（2026-10-14 至 10-18）</summary>
