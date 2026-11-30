@@ -59,14 +59,14 @@
 
 ### 旗舰版 · 星空 AI 智能运营调控终端 + S7 备货物流
 
-Codex 旗舰发行 **3.0.61**，插件 **3.0.61+codex-flagship.20261129.2**，内含 **0.2.0-alpha.43** 引擎（**45 个 Skill** 含 S7 备货物流 + 3 大知识库）。
+Codex 旗舰发行 **3.0.62**，插件 **3.0.62+codex-flagship.20261130.1**，内含 **0.2.0-alpha.44** 引擎（**45 个 Skill** 含 S7 备货物流 + 3 大知识库）。
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.61-codex-flagship/Starsky-Codex-Flagship-3.0.61-windows.zip) |
-| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.61-codex-flagship/Starsky-Codex-Flagship-3.0.61-macos.zip) |
+| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.62-codex-flagship/Starsky-Codex-Flagship-3.0.62-windows.zip) |
+| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.62-codex-flagship/Starsky-Codex-Flagship-3.0.62-macos.zip) |
 
-[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.0.61-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [会员更新说明](docs/flagship/会员更新说明.md)
+[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.0.62-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [会员更新说明](docs/flagship/会员更新说明.md)
 
 完整解压 → 打开 `00-先读我_起步指引卡.html` → 运行「申请授权」 → 联系星空主理人（微信 `free312aj` ｜ 客服 QQ `229003618`）发送“Codex 正式版 + 旗舰版 + 系统 + 本机申请码” → 确认购买后取得 **`SKYC2.`** 本机授权 → 运行「安装与更新」 → 重启 官方 Codex 后新会话输入「启动星空」。不要发送店铺凭据。
 
@@ -109,19 +109,20 @@ Codex 运营发行 **3.0.49**，插件 **3.0.49+codex-basic.20261112.1**（40 �
 
 正式版只接收本正式版通道（`SKYC2.`）的对应档位更新。旧测试版 `SKYC1.` 授权不会自动转换成正式版授权；授权绑定申请时的电脑，不支持换机；不同版本档需联系作者分别办理。
 
-## 最新版本 · 旗舰版 3.0.61（2026-11-29）
+## 最新版本 · 旗舰版 3.0.62（2026-11-30）
 
-运营版 **3.0.49**，旗舰版 **3.0.61**。
+运营版 **3.0.49**，旗舰版 **3.0.62**。
 
+- **S6 运营终端新增 SP-API 全字段文案一键审核推送（`0.2.0-alpha.44`）**：标题、五点、长描述、ST 搜索词与特殊卖点按 SKU 原子推送，推送前完成品牌前缀、字符上限、ST 249 字节、安全 HTML 与词库合规校验及写前冲突检查，推送后约 3 秒自动回读确认、不一致即完整回滚；已装终端更新插件后自动热更新引擎，不动店铺数据与配置。
 - **1 页极简起步指引卡 + 腾讯 `ima` 共享知识库上线**：安装包内下线冗余的多页离线 HTML/Markdown 说明文档，统一精简为 `00-先读我_起步指引卡.html`、`先读我.md`、`正式版_使用条款.md` 与 `S5接入模板/`；完整手册与排障指南集中在 `ima` 目录 **`00A_桌面插件版使用说明`**，支持入库后限定目录向 AI 提问。
 - **全面升级「星空 AI 智能运营调控终端」**：网页主看板、接入向导、飞书通知卡及桌面入口统一为「启动星空运营终端 / 星空每日经营简报 / 停止星空运营终端」，安装升级自动清理旧版图标，保留数据目录与旧口令兼容。
 - **三大主流 ERP 齐活（赛狐综合看板 + 父体广告视图）**：支持赛狐 ERP 只读同步与综合看板（今天先做、销售利润、库存补货、广告投放、费用明细、成本底盘）；领星 / 优麦云单元页支持父体→子体广告视图。
 - **S7 备货物流与独立备货看板（45 个 Skill）**：支持箱唛清单逐箱对账、报关资料与货代发票待审核草稿、父体折叠、货代进度、截图归档与结款台账导出。
-- **1688 辅助升级至 `v1.1.2` 与悬浮窗优化**：1688 辅助增强启动防冲突锁、优雅退出、详情页缓存防串页与新版搜索页兼容；导航悬浮窗为 `Codex-星空导航`，引擎为 `0.2.0-alpha.43`。
+- **1688 辅助升级至 `v1.1.2` 与悬浮窗优化**：1688 辅助增强启动防冲突锁、优雅退出、详情页缓存防串页与新版搜索页兼容；导航悬浮窗为 `Codex-星空导航`，引擎为 `0.2.0-alpha.44`。
 
 ## 产品演进
 
-星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.9 – 3.0.49 / 旗舰版 3.0.9 – 3.0.61。完整实操指引可在 `ima` 共享知识库查阅。
+星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.9 – 3.0.49 / 旗舰版 3.0.9 – 3.0.62。完整实操指引可在 `ima` 共享知识库查阅。
 
 <details>
 <summary><b>阶段一 · 搭起选品到上架的主链路</b>（2026-10-14 至 10-18）</summary>
