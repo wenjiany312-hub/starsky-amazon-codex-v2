@@ -59,14 +59,14 @@
 
 ### 旗舰版 · 星空 AI 智能运营调控终端 + S7 备货物流
 
-Codex 旗舰发行 **3.0.63**，插件 **3.0.63+codex-flagship.20261202.1**，内含 **0.2.0-alpha.45** 引擎（**45 个 Skill** 含 S7 备货物流 + 3 大知识库）。
+Codex 旗舰发行 **3.0.64**，插件 **3.0.64+codex-flagship.20261203.1**，内含 **0.2.0-alpha.45** 引擎（**45 个 Skill** 含 S7 备货物流 + 3 大知识库）。
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.63-codex-flagship/Starsky-Codex-Flagship-3.0.63-windows.zip) |
-| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.63-codex-flagship/Starsky-Codex-Flagship-3.0.63-macos.zip) |
+| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.64-codex-flagship/Starsky-Codex-Flagship-3.0.64-windows.zip) |
+| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.0.64-codex-flagship/Starsky-Codex-Flagship-3.0.64-macos.zip) |
 
-[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.0.63-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [会员更新说明](docs/flagship/会员更新说明.md)
+[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.0.64-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [会员更新说明](docs/flagship/会员更新说明.md)
 
 完整解压 → 打开 `00-先读我_起步指引卡.html` → 运行「申请授权」 → 联系星空主理人（微信 `free312aj` ｜ 客服 QQ `229003618`）发送“Codex 正式版 + 旗舰版 + 系统 + 本机申请码” → 确认购买后取得 **`SKYC2.`** 本机授权 → 运行「安装与更新」 → 重启 官方 Codex 后新会话输入「启动星空」。不要发送店铺凭据。
 
@@ -109,10 +109,11 @@ Codex 运营发行 **3.0.49**，插件 **3.0.49+codex-basic.20261112.1**（40 �
 
 正式版只接收本正式版通道（`SKYC2.`）的对应档位更新。旧测试版 `SKYC1.` 授权不会自动转换成正式版授权；授权绑定申请时的电脑，不支持换机；不同版本档需联系作者分别办理。
 
-## 最新版本 · 旗舰版 3.0.63（2026-12-02）
+## 最新版本 · 旗舰版 3.0.64（2026-12-03）
 
-运营版 **3.0.49**，旗舰版 **3.0.63**。
+运营版 **3.0.49**，旗舰版 **3.0.64**。
 
+- **卖家精灵 MCP v2 迁移与三源并联独立路由 + 免费优先 4 层 USPTO 商标排查链**：一键接入与配置检查全面升级至 `https://mcp.sellersprite.com/v2/mcp`（适配 2026-12-08 v1 下线，自动平滑升级粘贴的旧 `/mcp` 地址并适配 32 个 v2 扁平工具）；Sorftime / SIF / 卖家精灵三源严格并联独立，仅用 Sorftime + SIF 的年费客户可无依赖完成 S1–S5 全链路；USPTO 商标检测采用本地词典 → 动态工具探测 → 宿主浏览器免费实时查询（`tmsearch.uspto.gov`）→ 预填官网检索链接 4 层降级链，彻底摆脱对已下线商标接口的依赖。
 - **S6 补齐 SP 广告全动作与售价一键审核推送（`0.2.0-alpha.45`）**：已有 ASIN 定向启停/改价、广告组启停与默认出价、否定 ASIN 与预防性否定词、新建纯 ASIN 定向（PAT）活动，并正式开放售价调整（预检 + 网页确认 + 写前复核 + 一键回滚，不动 B2B 与促销价）；运营策略提醒可在审核网页勾选放行，硬规则继续严拦；新增批次作废释放对象锁，9001 审核页改为后台异步启动不再卡顿。
 - **S6 运营终端新增 SP-API 全字段文案一键审核推送（`0.2.0-alpha.44`）**：标题、五点、长描述、ST 搜索词与特殊卖点按 SKU 原子推送，推送前完成品牌前缀、字符上限、ST 249 字节、安全 HTML 与词库合规校验及写前冲突检查，推送后约 3 秒自动回读确认、不一致即完整回滚；已装终端更新插件后自动热更新引擎，不动店铺数据与配置。
 - **1 页极简起步指引卡 + 腾讯 `ima` 共享知识库上线**：安装包内下线冗余的多页离线 HTML/Markdown 说明文档，统一精简为 `00-先读我_起步指引卡.html`、`先读我.md`、`正式版_使用条款.md` 与 `S5接入模板/`；完整手册与排障指南集中在 `ima` 目录 **`00A_桌面插件版使用说明`**，支持入库后限定目录向 AI 提问。
@@ -123,7 +124,7 @@ Codex 运营发行 **3.0.49**，插件 **3.0.49+codex-basic.20261112.1**（40 �
 
 ## 产品演进
 
-星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.9 – 3.0.49 / 旗舰版 3.0.9 – 3.0.63。完整实操指引可在 `ima` 共享知识库查阅。
+星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.9 – 3.0.49 / 旗舰版 3.0.9 – 3.0.64。完整实操指引可在 `ima` 共享知识库查阅。
 
 <details>
 <summary><b>阶段一 · 搭起选品到上架的主链路</b>（2026-10-14 至 10-18）</summary>
