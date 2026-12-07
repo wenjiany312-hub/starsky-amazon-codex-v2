@@ -2,24 +2,24 @@
   "schema": 1,
   "product": "starsky-codex-v2",
   "tier": "flagship",
-  "latest_preview": "3.0.65",
-  "stable_release": "3.0.64",
-  "version": "3.0.65",
-  "plugin_version": "3.0.65+codex-flagship.20261206.1",
-  "engine_version": "0.2.0-alpha.46",
-  "updated": "2026-12-06",
-  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.0.65-codex-flagship",
+  "latest_preview": "3.0.66",
+  "stable_release": "3.0.65",
+  "version": "3.0.66",
+  "plugin_version": "3.0.66+codex-flagship.20261207.1",
+  "engine_version": "0.2.0-alpha.47",
+  "updated": "2026-12-07",
+  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.0.66-codex-flagship",
   "platforms": {
     "windows": {
-      "file": "Starsky-Codex-Flagship-3.0.65-windows.zip",
-      "sha256": "5903fa5e3dee0a946aa90d1c8ef89e0997faf928a4cf83ed98fc544a6b997f69",
-      "bytes": 14888818
+      "file": "Starsky-Codex-Flagship-3.0.66-windows.zip",
+      "sha256": "fa4e6a0ad09c1ea845e90a156fe65818e616d2d0a068c3792924f3eca5441ecb",
+      "bytes": 14918739
     },
     "macos": {
-      "file": "Starsky-Codex-Flagship-3.0.65-macos.zip",
-      "sha256": "cba873b30e7be425d17fb9053d31a5f5b551b966492bacae4002803f94c5d412",
-      "bytes": 14885798
+      "file": "Starsky-Codex-Flagship-3.0.66-macos.zip",
+      "sha256": "2e9ea4b73b76b8d90f3dd730c93aff686f90483d2cae2a3572cb9f5f67a71c6c",
+      "bytes": 14915724
     }
   },
-  "release_tag": "v3.0.65-codex-flagship"
+  "release_tag": "v3.0.66-codex-flagship"
 }
