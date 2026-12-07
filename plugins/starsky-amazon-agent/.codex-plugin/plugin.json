@@ -1,0 +1,34 @@
+{
+  "name": "starsky-amazon-agent",
+  "version": "3.0.67+codex-flagship.20261207.2",
+  "description": "星空亚马逊 Agent：每天一份经营简报与运营/广告调整建议，你确认才会改店铺；同时包含 S1 选品、S2 文案、S3 视觉、S4 广告、S5 运营、S6 星空 AI 智能运营调控终端与 S7 备货物流全流程。",
+  "author": {
+    "name": "坚哥"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "amazon",
+    "codex",
+    "starsky",
+    "listing",
+    "ads"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "星空亚马逊 Agent",
+    "shortDescription": "每天早上一份经营简报，告诉你店铺昨天怎么样、今天该调什么；你点头，才改。",
+    "longDescription": "星空 AI 智能运营调控终端，把你自己的亚马逊店铺数据，变成每天一份能直接行动的经营简报。支持亚马逊官方 API 与领星、优麦云、赛狐三大主流 ERP，自动汇总各站点的销售、订单、广告花费和扣广告后利润（估算），盯住断货、广告突然不花钱、库存撑不到新货等问题，并告诉你今天先处理哪几件事、每条为什么这么建议。你认可的建议勾选后生成审核报告，逐条看清楚“现在是什么、改成什么”，由你本人确认才会写入店铺；写完自动回读核对，不满意可以回滚。同时内置 S7 备货物流（箱唛对清单、报关资料与货代发票待审核稿、独立备货看板）及 S1–S5 全流程，数据和密钥都留在你自己的电脑里，说「启动星空」或「打开运营终端」开始。",
+    "developerName": "坚哥 · 星空的跨境圈子",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "打开运营终端",
+      "今天经营怎么样",
+      "备货物流",
+      "启动星空"
+    ]
+  }
+}
