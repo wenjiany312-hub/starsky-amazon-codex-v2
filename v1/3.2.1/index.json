@@ -1,0 +1,11 @@
+{
+  "bytes": 12001,
+  "file": "grants.zip",
+  "generated_at": "2026-12-17T04:48:39.889866+00:00",
+  "key_id": "39db1dbcaae23df47c53278eb87ae571",
+  "payload_sha256": "c82729cbb500e36b364cb9b2719e56fcb662a6289b493ab8ca4b1d4c46dd6ae9",
+  "product": "starsky-codex-v2",
+  "schema": 1,
+  "sha256": "791ceff50b373c9379d7da9ece81e5e45a2b8ba663436f3804dee392f2b0d6d9",
+  "version": "3.2.1"
+}
