@@ -86,14 +86,14 @@
 
 ### 旗舰版 · 星空 AI 智能运营调控终端 + S7 备货物流
 
-Codex 旗舰发行 **3.2.2**，插件 **3.2.2+codex-flagship.20261218.1**，内含 **0.2.0-alpha.56** 引擎（**46 个 Skill** 含 S7 备货物流 + 3 大知识库）。
+Codex 旗舰发行 **3.2.3**，插件 **3.2.3+codex-flagship.20261218.2**，内含 **0.2.0-alpha.56** 引擎（**46 个 Skill** 含 S7 备货物流 + 3 大知识库）。
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.2-codex-flagship/Starsky-Codex-Flagship-3.2.2-windows.zip) |
-| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.2-codex-flagship/Starsky-Codex-Flagship-3.2.2-macos.zip) |
+| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.3-codex-flagship/Starsky-Codex-Flagship-3.2.3-windows.zip) |
+| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.3-codex-flagship/Starsky-Codex-Flagship-3.2.3-macos.zip) |
 
-[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.2.2-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [会员更新说明](docs/flagship/会员更新说明.md)
+[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.2.3-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [会员更新说明](docs/flagship/会员更新说明.md)
 
 完整解压 → 打开 `00-先读我_起步指引卡.html` → 运行「申请授权」 → 联系星空主理人（微信 `free312aj`）发送“Codex 正式版 + 旗舰版 + 系统 + 本机申请码” → 确认购买后取得 **`SKYC2.`** 本机授权 → 运行「安装与更新」 → 重启 官方 Codex 后新会话输入「启动星空」。不要发送店铺凭据。
 
@@ -109,12 +109,12 @@ Codex 旗舰发行 **3.2.2**，插件 **3.2.2+codex-flagship.20261218.1**，内�
 
 ### 运营版（S1–S5 全流程）
 
-Codex 运营发行 **3.2.2**，插件 **3.2.2+codex-basic.20261218.1**（41 个 Skill + 3 大知识库，完整覆盖 S1–S5）。
+Codex 运营发行 **3.2.3**，插件 **3.2.3+codex-basic.20261218.2**（41 个 Skill + 3 大知识库，完整覆盖 S1–S5）。
 
 | 平台 | 安装包 | 首次入口 |
 | --- | --- | --- |
-| Windows | [Windows 安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.2/Starsky-Codex-3.2.2-windows.zip) | 完整解压，打开 `00-先读我_起步指引卡.html`，运行 `申请授权.bat` |
-| macOS | [Mac 安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.2/Starsky-Codex-3.2.2-macos.zip) | 完整解压，打开 `00-先读我_起步指引卡.html`，运行 `申请授权.command` |
+| Windows | [Windows 安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.3/Starsky-Codex-3.2.3-windows.zip) | 完整解压，打开 `00-先读我_起步指引卡.html`，运行 `申请授权.bat` |
+| macOS | [Mac 安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.3/Starsky-Codex-3.2.3-macos.zip) | 完整解压，打开 `00-先读我_起步指引卡.html`，运行 `申请授权.command` |
 
 [全部发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases) · [安装与授权](docs/安装与授权.md) · [年度更新与续期](docs/会员更新说明.md) · [问题反馈](docs/问题反馈.md)
 
@@ -136,9 +136,15 @@ Codex 运营发行 **3.2.2**，插件 **3.2.2+codex-basic.20261218.1**（41 个 
 
 正式版只接收本正式版通道（`SKYC2.`）的对应档位更新。旧测试版 `SKYC1.` 授权不会自动转换成正式版授权；授权绑定申请时的电脑，不支持换机；不同版本档需联系作者分别办理。
 
-## 最新版本 · 运营版 V3.2.2 & 旗舰版 V3.2.2（2026-12-18）
+## 最新版本 · 运营版 V3.2.3 & 旗舰版 V3.2.3（2026-12-18）
 
-### ✨ V3.2.2 核心更新（2026-12-18）
+### ✨ V3.2.3 核心更新（2026-12-18）
+
+- **Windows 中控台启动与代理兼容性彻底修复**：运营中控台（`127.0.0.1:9755`）与旗舰中控台（`127.0.0.1:9001/9788`）本地健康检查强制绕过 Windows 系统代理，彻底解决开代理时卡顿误报 `Server failed health check on port 9755` 的问题。
+- **Windows 后台进程脱离与无黑框静默拉起**：`basic_ops_hub.py` 后台服务采用 `pythonw.exe` + Windows Job Object 脱离标记（`DETACHED_PROCESS | CREATE_NEW_PROCESS_GROUP | CREATE_BREAKAWAY_FROM_JOB`），防止客户端会话结束或关窗时误杀 `9755` 服务导致内置浏览器 `ERR_CONNECTION_REFUSED`；桌面启动器加 `CREATE_NO_WINDOW` 并自动静默热更新，升级后无需重装桌面图标即可生效。
+- **欢迎卡防轻量模型删减**：加固「启动星空」首卡逐字输出约束，避免轻量模型压缩卡片时吞掉底部「在内置浏览器打开运营中控台」提示行。
+
+### ✨ V3.2.2 功能与路由加固（2026-12-18）
 
 - **旗舰版欢迎卡双中控联动与内置浏览器直达**：旗舰版「启动星空」卡片新增 `S6 旗舰中控台` / `S7 备货物流` 与「在内置浏览器打开旗舰中控台 / `Starsky Max`」选项；配套 `terminal.py launch --no-open` 静默拉起 `9788` 服务并直接交由右侧内置浏览器打开，不再误弹外置浏览器（桌面「Starsky Max」图标继续走系统默认浏览器）。
 - **入口路由与稳定性加固**：修复入口多行折叠描述解析并补齐旗舰版 S6/S7 直达触发词，补充 Windows 专用运行环境路径提醒，运营版与旗舰版保持严格分档隔离。
@@ -152,7 +158,7 @@ Codex 运营发行 **3.2.2**，插件 **3.2.2+codex-basic.20261218.1**（41 个 
 - **S1–S4 无阻塞基线先行 + 老品多变体独立 14 板块文案**：S1 6 大子页签 + 1688 锁厂算账与全屏毛利计算器；S2 动态三阶词库大表 + **在售多变体按子 ASIN 页签独立成套输出完整 14 板块文案**（优先尊重线上人工稿长度）；S3 首选厂锁图防串图 + 11 类目 DTC 模板 + 五通道出图协同（Google Flow / ChatGPT 同对话连出为主力，内置备选 Gemini 网页端同对话连出与逐张实时自动裁切回填，加双端高级 A+ 与品牌故事 1:1 展台及即梦 15s 短视频）；S4 盈亏平衡测算器与占位 SKU 先行导出官方暂停态 Bulk。
 - **S5 零 API 闭环与可选扩展**：`5.1` 零 API 离线广告报表 Wilson 区间诊断 & 调价 Bulk 并把出单词回流 S2；同时支持 `5.2` 单店 API 上架直推与 `5.3` 领星飞书日报。完整 V3.2.1 新版图文手册与 38 张场景口令卡已全量上线腾讯 `ima`「`星空跨境AI运营版`」。
 
-### 🚀 旗舰版 · 3.2.2（引擎 `0.2.0-alpha.56` · 双中台完整能力，含上述 V3.2.1 全部运营版升级）
+### 🚀 旗舰版 · 3.2.3（引擎 `0.2.0-alpha.56` · 双中台完整能力，含上述 V3.2.1 全部运营版升级）
 
 旗舰版 **100% 保留并集成上述 V3.2.1 `Starsky AI`（9755）可视化运营中控台、每日选品日报雷达与 S1–S5 全链路升级**，同时叠加旗舰专属的 **S6（9788 产品运营中台 × 9001 多店审核台）** 与 **S7 备货物流**：
 
@@ -177,7 +183,7 @@ Codex 运营发行 **3.2.2**，插件 **3.2.2+codex-basic.20261218.1**（41 个 
 
 ## 产品演进
 
-星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.9 – 3.2.2 / 旗舰版 3.0.9 – 3.2.2。完整实操指引可在 `ima` 共享知识库查阅。
+星空亚马逊 Agent从 2026-10 起按阶段迭代，越往后越好用。以下按阶段归纳，展开查看；运营版 3.0.9 – 3.2.3 / 旗舰版 3.0.9 – 3.2.3。完整实操指引可在 `ima` 共享知识库查阅。
 
 <details>
 <summary><b>阶段一 · 搭起选品到上架的主链路</b>（2026-10-14 至 10-18）</summary>
