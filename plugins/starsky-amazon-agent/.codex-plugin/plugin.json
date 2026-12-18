@@ -1,0 +1,34 @@
+{
+  "name": "starsky-amazon-agent",
+  "version": "3.2.3+codex-basic.20261218.2",
+  "description": "星空亚马逊运营中控台（Starsky AI）V3.2：每日选品雷达与 S1–S5 极速全链路智能工作台，一键启用。",
+  "author": {
+    "name": "坚哥"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "amazon",
+    "codex",
+    "starsky",
+    "listing",
+    "ads"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "星空亚马逊运营中控台 (Starsky AI)",
+    "shortDescription": "S1–S5 实战中控台：选品雷达、词库文案、双端视觉、广告 Bulk 与运营复盘。",
+    "longDescription": "将 S1 选品与供应链、S2 动态词库与文案、S3 视觉与双端 A+、S4 广告架构与 Bulk、S5 上架诊断与飞书日报整合为统一本地中控台（Starsky AI · 端口 9755）。支持多底座项目齐平共享，先交互拍板再一键跑通，所有店铺写入均需人工确认。",
+    "developerName": "坚哥 · 星空的跨境圈子",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "启动星空。先出价值卡，再问我要做哪一块。",
+      "启动星空 S1: 选品板块。这个品能不能做？",
+      "启动星空 S4: 广告板块。广告怎么搭，不要直接上传。",
+      "今日巡检。领星已配置，直接出昨天的三个数字。"
+    ]
+  }
+}
