@@ -2,22 +2,22 @@
   "schema": 1,
   "product": "starsky-codex-v2",
   "tier": "basic",
-  "latest_preview": "3.2.1",
-  "stable_release": "3.2.1",
-  "version": "3.2.1",
-  "plugin_version": "3.2.1+codex-basic.20261216.1",
-  "updated": "2026-12-16",
-  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.2.1",
+  "latest_preview": "3.2.2",
+  "stable_release": "3.2.2",
+  "version": "3.2.2",
+  "plugin_version": "3.2.2+codex-basic.20261218.1",
+  "updated": "2026-12-18",
+  "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.2.2",
   "platforms": {
     "windows": {
-      "file": "Starsky-Codex-3.2.1-windows.zip",
-      "sha256": "94b0c599e4524ddb3b69cac5966232b17b6a80f4bf5783b3b4cd6301fa5a1003",
-      "bytes": 7235922
+      "file": "Starsky-Codex-3.2.2-windows.zip",
+      "sha256": "bc85e9dd0362200a164f264fc6d830fcee06e158e93092423e152e318bdc5eec",
+      "bytes": 7236217
     },
     "macos": {
-      "file": "Starsky-Codex-3.2.1-macos.zip",
-      "sha256": "bafdb2db9b84010325e700be34b5ef781cfbd05f6142c59424438e863181f67a",
-      "bytes": 7232904
+      "file": "Starsky-Codex-3.2.2-macos.zip",
+      "sha256": "5835d6bd7674107a0c8be307b6f15da1e656d56916199daf776fad06a36290f7",
+      "bytes": 7233204
     }
   }
 }
