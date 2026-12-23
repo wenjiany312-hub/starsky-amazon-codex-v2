@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "product": "starsky-codex-v2",
+  "tier": "flagship",
+  "version": "3.2.4",
+  "plugin_version": "3.2.4+codex-flagship.20261222.1",
+  "platform": "windows",
+  "mac_hardware_tested": false,
+  "files": {
+    "00-先读我_起步指引卡.html": "0dfc6ea75658856934fa8bc750873a9a805fbf21a458e47c6402c0a4898dd179",
+    "S5接入模板/赛狐密钥.txt": "05b2d1412ca451dce68a83bf2d04a19f6e29154eaee2512c4764e6ebad598241",
+    "S5接入模板/领星密钥.txt": "ddb4bc21282f474d712805525b83acc40482dff4f28b87b228b2115b9d17ad5c",
+    "S5接入模板/飞书配置.txt": "3e49cb7c471646bcd462398418369665a5f74363a2e7d3ac1b47fc6eb17b5ed6",
+    "bootstrap.py": "cc185e4e8844a313880af20db83a173da7d5c4b661dd0e398117df177c3a099f",
+    "git_unlock.py": "1056fbc6e5190d5a337828c88d628564d0e0e4d90fd162f3198a67fecb55d16e",
+    "host.json": "6cc3ab2f45d8a278f71a908bdfe7f7c776ba0f6f39ab29b46f1fb4a6edb8762f",
+    "host_support.py": "b7d10793371b424a005f261df7c1171c3dab086634858f8c1885885c9afa4afa",
+    "license_public.pem": "2dadcdb0f7d958e4a1611249817fd0a71f0c6b192ca1c8139ccc373dc321e5fa",
+    "mcp_1688_probe.py": "eac5871dd94a7aeb1a0445f1274d83d7242436c10b2033d4e8fea5547c2232d7",
+    "member_updates.py": "bb9b011af9f254a013f4efa48a43028b93a9995e7d0496457d5339c3e8659286",
+    "payload.enc": "63034b0e42de5d4d8530bb0b15481fe24923c7b23e2f1fe7f1cf35712134ba49",
+    "requirements.txt": "a2d83d31f6dd4d9bdf145afc99e14f11d6e17abb6c670b824db2b3be5ba13200",
+    "runtime_provision.py": "04ca4b67ec7bbb10c2718323628e3e8392d5c6287c972041feb6f5e5780ed4fe",
+    "sandbox_support.py": "b8e33677490502026e5e5b7d09f5cf91a2eb33fdd787da6cb8c265fe5daa5dea",
+    "starsky_installer.py": "7663dcf60bd6cf7119eedde514e4fb8bfd97f1beb26a8dd6323a4c075e535fe1",
+    "一键体检.bat": "dedbac24668423f80798dd6a62606896cdb5672187866eb8af2b556b68901fd2",
+    "先读我.md": "e22d436cb197209406c043a074503b7c3a55f0051cae8afd78902d2e1f1696cd",
+    "启动.ps1": "bf0ba84c7436b30812763dedc899a1a585bb6b1f43f233b272266d2ed7995c2a",
+    "安装1688.bat": "46fc02f25e26db37ccea587d09586de4e6ac6e93964d174b617ece3d35077fd1",
+    "安装与更新.bat": "b8db482df4d814f0e261bcf8bbc706e073240bffeb3835b2eefe9340adb73702",
+    "安装产品推广知识库.bat": "49e14b75783ffa31942ed83bf605d85759b1010e3c6e9609fa6f7bb4cfdf5d20",
+    "安装广告知识库.bat": "9b9aeca477af7994ed902ecfd8cf9483fad2fe6e986cc22675c7e4689db2b529",
+    "安装选品知识库.bat": "541b84a9fc2eb6ef4f034372f5a514627b4513eae2145b9321ed261c39cb8042",
+    "检查新版.bat": "10705bf61823eca8e574f074ab15f91097aa7746799e4c9900393685396471db",
+    "正式版_使用条款.md": "42f6b5efdfe6e411214b2ef461bd481b430b7867cb8104cb78c4c24243300f10",
+    "申请授权.bat": "e5ead9686f14a35cecb4ec1a3562b5b30c92a90bc56fd66d2d0a9f4b8a73467a"
+  },
+  "encryption": {
+    "algorithm": "AES-256-GCM",
+    "key_id": "4960562828823ec28b74b260e9b10b76"
+  }
+}
