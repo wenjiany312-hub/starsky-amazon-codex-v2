@@ -86,14 +86,14 @@
 
 ### 旗舰版 · 星空 AI 智能运营调控终端 + S7 备货物流
 
-Codex 旗舰发行 **3.2.3**，插件 **3.2.3+codex-flagship.20261218.2**，内含 **0.2.0-alpha.56** 引擎（**46 个 Skill** 含 S7 备货物流 + 3 大知识库）。
+Codex 旗舰发行 **3.2.4**，插件 **3.2.4+codex-flagship.20261222.1**，内含 **0.2.0-alpha.58** 引擎（**46 个 Skill** 含 S7 备货物流 + 3 大知识库）。
 
 | 平台 | 安装包 |
 | --- | --- |
-| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.3-codex-flagship/Starsky-Codex-Flagship-3.2.3-windows.zip) |
-| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.3-codex-flagship/Starsky-Codex-Flagship-3.2.3-macos.zip) |
+| Windows | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.4-codex-flagship/Starsky-Codex-Flagship-3.2.4-windows.zip) |
+| macOS | [旗舰版安装包](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/download/v3.2.4-codex-flagship/Starsky-Codex-Flagship-3.2.4-macos.zip) |
 
-[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.2.3-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [会员更新说明](docs/flagship/会员更新说明.md)
+[发行与校验文件](https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.2.4-codex-flagship) · [安装与授权](docs/flagship/安装与授权.md) · [会员更新说明](docs/flagship/会员更新说明.md)
 
 完整解压 → 打开 `00-先读我_起步指引卡.html` → 运行「申请授权」 → 联系星空主理人（微信 `free312aj`）发送“Codex 正式版 + 旗舰版 + 系统 + 本机申请码” → 确认购买后取得 **`SKYC2.`** 本机授权 → 运行「安装与更新」 → 重启 官方 Codex 后新会话输入「启动星空」。不要发送店铺凭据。
 
@@ -136,7 +136,15 @@ Codex 运营发行 **3.2.3**，插件 **3.2.3+codex-basic.20261218.2**（41 个 
 
 正式版只接收本正式版通道（`SKYC2.`）的对应档位更新。旧测试版 `SKYC1.` 授权不会自动转换成正式版授权；授权绑定申请时的电脑，不支持换机；不同版本档需联系作者分别办理。
 
-## 最新版本 · 运营版 V3.2.3 & 旗舰版 V3.2.3（2026-12-18）
+## 最新版本 · 运营版 V3.2.3 & 旗舰版 V3.2.4（2026-12-22）
+
+### ✨ V3.2.4 旗舰版核心更新（2026-12-22）
+
+- **广告送审前经营校验接入审核台账**：新增库存、成本、盈利、合规四项只读校验。库存需为 24 小时内可售快照且可售数量大于 0；成本表需完整并绑定来源哈希、售价与目标 ACoS 有效；盈利需订单/广告数据完整且净利润为正；合规需有效人工确认且页面无内部备注、词库无待核对规格词。未通过直接阻断审核；审批后证据变化标记冲突且不发送广告修改，审核记录绑定校验快照与哈希。
+- **旗舰中控台与运营中台**：终端数据接口新增 gzip + ETag（122MB 数据约压缩至 3.9MB，未变化返回 304）；老板大盘按站点本地日期展示、按真实未同步站点提示并校正广告后利润率标签与 S7 文案；侧栏与老板视图店铺/站点范围联动；Ops OS 外壳主题统一。
+- **关键词路由、盈利分析与审核工作流**：同步关键词路由、盈利分析、审核流程及配套测试，补齐运营中台工作台能力。
+- **Mac 兼容与 S1 极速流程修复**：过滤跨系统共享配置里的无效路径；兼容 macOS 临时目录系统符号链接下的安装路径校验；变更历史同步支持时间注入；S1 极速路线图（v3.fast）步骤兼容缺省 skill/mcp 字段，步骤卡核对兼容模型建议行取消后的卡片；同版本解锁补建桌面入口。
+- **完整延续 3.2.3 与 3.2.1 双中台能力**：保留 Starsky AI（9755）与 Starsky Max（9001/9788）双中台、S6 产品运营中台、S7 备货物流与桌面双入口。
 
 ### ✨ V3.2.3 核心更新（2026-12-18）
 
@@ -158,7 +166,7 @@ Codex 运营发行 **3.2.3**，插件 **3.2.3+codex-basic.20261218.2**（41 个 
 - **S1–S4 无阻塞基线先行 + 老品多变体独立 14 板块文案**：S1 6 大子页签 + 1688 锁厂算账与全屏毛利计算器；S2 动态三阶词库大表 + **在售多变体按子 ASIN 页签独立成套输出完整 14 板块文案**（优先尊重线上人工稿长度）；S3 首选厂锁图防串图 + 11 类目 DTC 模板 + 五通道出图协同（Google Flow / ChatGPT 同对话连出为主力，内置备选 Gemini 网页端同对话连出与逐张实时自动裁切回填，加双端高级 A+ 与品牌故事 1:1 展台及即梦 15s 短视频）；S4 盈亏平衡测算器与占位 SKU 先行导出官方暂停态 Bulk。
 - **S5 零 API 闭环与可选扩展**：`5.1` 零 API 离线广告报表 Wilson 区间诊断 & 调价 Bulk 并把出单词回流 S2；同时支持 `5.2` 单店 API 上架直推与 `5.3` 领星飞书日报。完整 V3.2.1 新版图文手册与 38 张场景口令卡已全量上线腾讯 `ima`「`星空跨境AI运营版`」。
 
-### 🚀 旗舰版 · 3.2.3（引擎 `0.2.0-alpha.56` · 双中台完整能力，含上述 V3.2.1 全部运营版升级）
+### 🚀 旗舰版 · 3.2.4（引擎 `0.2.0-alpha.58` · 双中台完整能力，含上述 V3.2.1 全部运营版升级）
 
 旗舰版 **100% 保留并集成上述 V3.2.1 `Starsky AI`（9755）可视化运营中控台、每日选品日报雷达与 S1–S5 全链路升级**，同时叠加旗舰专属的 **S6（9788 产品运营中台 × 9001 多店审核台）** 与 **S7 备货物流**：
 
