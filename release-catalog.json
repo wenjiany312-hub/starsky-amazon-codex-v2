@@ -11,13 +11,13 @@
   "platforms": {
     "windows": {
       "file": "Starsky-Codex-3.2.5-windows.zip",
-      "sha256": "4718842fb228b2ec380a595c271a4c9e6cce308877c0082f77a1c0ce888d2ab5",
-      "bytes": 7264794
+      "sha256": "ebaa4ae5465d0ebaf7cf31799155a2cd1585192362afca4ff16150cb56784c0c",
+      "bytes": 7286633
     },
     "macos": {
       "file": "Starsky-Codex-3.2.5-macos.zip",
-      "sha256": "e1becf20f4eb7e5b46496055ff7f3dddfe23ba3f05ac80dc3f9a2a9db4007c12",
-      "bytes": 7261780
+      "sha256": "14e28a7adac8adf9a5db73a51dcb2b17d3f3cee25941eeb2520887d74db9268f",
+      "bytes": 7283617
     }
   }
 }

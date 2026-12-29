@@ -11,13 +11,13 @@
   "platforms": {
     "windows": {
       "file": "Starsky-Codex-Flagship-3.2.5-windows.zip",
-      "sha256": "dea2aed40d7ee0b7d557a935eabbc9ad5e2c4f853e6ae2f07fbd268dfdca23ac",
-      "bytes": 16525014
+      "sha256": "dd915431a02e328f321aa081c66793f282ac60fe5a7a2c2a66b182c5ea19cc1e",
+      "bytes": 16655071
     },
     "macos": {
       "file": "Starsky-Codex-Flagship-3.2.5-macos.zip",
-      "sha256": "e1e335c522ee154aa57336e1d0ab9dc6146d9d85a044faf9cb67ab29179370bd",
-      "bytes": 16521998
+      "sha256": "d9152ada4a78e365ab3e23bfed2251ab473fbf6e75d2f4385bc8a828411cec9c",
+      "bytes": 16652049
     }
   },
   "engine_version": "0.2.0-alpha.59",
