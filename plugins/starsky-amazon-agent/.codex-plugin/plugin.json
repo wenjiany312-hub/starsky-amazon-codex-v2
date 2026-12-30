@@ -1,0 +1,33 @@
+{
+  "name": "starsky-amazon-agent",
+  "version": "3.2.8+codex-basic.20261230.1",
+  "description": "星空亚马逊 Agent（Codex）：把亚马逊选品、词库文案、视觉、广告架构与日常运营整理为有证据、可落盘的 S1–S5 工作流程（含三大内置知识库）。说「启动星空」开始。",
+  "author": {
+    "name": "坚哥"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "amazon",
+    "codex",
+    "starsky",
+    "listing",
+    "ads"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "星空亚马逊运营中控台 (Starsky AI)",
+    "shortDescription": "把亚马逊 S1 选品到 S5 日常运营整理为有证据、可落盘的工作流程。",
+    "longDescription": "把 S1: 选品板块、S2: 文案板块、S3: 视觉板块、S4: 广告板块、S5: 运营板块封装成 Codex 插件。启用后直接说「启动星空」，从五块选择卡开始。每步用精简卡片查看结论、报告、模型提醒与下一步；验收通过后提供可复制的阶段交接口令。不替用户上传广告或改后台。",
+    "developerName": "坚哥 · 星空的跨境圈子",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "启动星空",
+      "在内置浏览器打开运营中控台",
+      "检测星空配置"
+    ]
+  }
+}
