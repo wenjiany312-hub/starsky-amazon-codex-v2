@@ -5,19 +5,19 @@
   "latest_preview": "3.2.7",
   "stable_release": "3.2.7",
   "version": "3.2.7",
-  "plugin_version": "3.2.7+codex-basic.20261229.2",
-  "updated": "2026-12-29",
+  "plugin_version": "3.2.7+codex-basic.20261230.1",
+  "updated": "2026-12-30",
   "release_url": "https://github.com/wenjiany312-hub/starsky-amazon-codex-v2/releases/tag/v3.2.7",
   "platforms": {
     "windows": {
       "file": "Starsky-Codex-3.2.7-windows.zip",
-      "sha256": "5b48cd1a3dd263ef02315199517e7156c9006cc0b3f75a32c14ce97fde0b9470",
-      "bytes": 6964096
+      "sha256": "ea1dfb30c9fc5f11365d1ca41b710a9f325df0af86066000d62d84401c0d1230",
+      "bytes": 6968421
     },
     "macos": {
       "file": "Starsky-Codex-3.2.7-macos.zip",
-      "sha256": "dd7bbe8cbc4e375bdc16920b99fab78ac51c2189f1535f7f42419c247ea9d08e",
-      "bytes": 6961082
+      "sha256": "ab46866ee71fef7e4255f0a2ba8f7a83478c214f6fde5a68f6b68e5595af7435",
+      "bytes": 6965402
     }
   }
 }
